@@ -1,5 +1,5 @@
 Proposals for Agenda:
-Please feel free to add any topic you would like to talk about at the London UK workshop in June 17:
+Please feel free to add any topic you would like to talk about at the London UK workshop in June 12:
 
 ***
 

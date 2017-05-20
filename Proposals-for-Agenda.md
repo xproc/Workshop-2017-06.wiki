@@ -13,3 +13,9 @@ Achim says: Apart from progress reports I suggest to focus on the step library t
 
 
 ***
+
+Gerrit 2017-05-20: 
+
+We can also discuss logging, storing intermediate results for debugging purposes, and messages. See the label “[diagnostics](https://github.com/xproc/3.0-specification/labels/diagnostics)” of the 3.0 spec issues.
+
+***

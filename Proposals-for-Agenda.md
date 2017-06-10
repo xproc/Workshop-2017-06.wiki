@@ -10,6 +10,7 @@ Achim says: Apart from progress reports I suggest to focus on the step library t
 * What other steps do you need to do your work?
   * RDF/XML <-> NTriples?
   * PDF-Processing: Extract pages, delete pages, merge documents, ...
+  * p:sort - sort a document or a sequence of documents without using xslt.
 
 
 ***

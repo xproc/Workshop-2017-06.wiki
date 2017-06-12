@@ -12,6 +12,9 @@ Hangout URL:
 * Ari Nordström (AN)
 * Martin Kraetke (MK)
 * Gerrit Imsieke (GI)
+* Nic Gibson (NG)
+* Kourosh Mojar (KM)
+* Charles Foster (CF)
 
 ## Agenda
 
@@ -56,3 +59,4 @@ No new steps have been included (except Martin’s generic report step that isn�
 
 Infrastructure: File step proposals as issues in the [steps repo](https://github.com/xproc/steps)
 
+Transfer any proposals for steps from the 3.0-specification repo to said steps repo.

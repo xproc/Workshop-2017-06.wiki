@@ -148,3 +148,66 @@ DM et al.: How do we know when an XML document arrives on an input port whether 
 In order to be safe, call `p:document-properties()` on the document. 
 
 HH, DM: Can you introduce something like `p:has-stub(/) as xs:boolean`? Proposals for better names for this shortcut function are welcome.
+
+## Step library
+
+In principle, standardize EXProc steps
+
+Align with what EXPath file module offers
+
+Augment test suite accordingly (currently no EXProc steps covered)
+
+Add full and partial (content type based, wildcard based) archive extraction (resulting in sequences of documents with appropriate document properties)
+
+CF: Consider supporting tar and other archive formats.
+
+ABe: Consider writing an extension step for this.
+
+KM: Look at how the [BaseX archive module](http://docs.basex.org/wiki/Archive_Module) does it. 
+
+ABe: Maybe not create a step for each of the BaseX functions.
+
+GI: BaseX doesn’t rely on Zip manifests. NG: Yes, I want to keep manifests.
+
+-------
+
+Introduce a compatibility option (EPUB, …). Or use (some of) the serialization options (media-type, version, …) 
+
+In the absence of such an option, look at the mimetype file
+
+Explain what “EPUB compatibility” (or media-type="application/epub+zip") means: Not compressing the mimetype file and putting it first. 
+
+Or don’t specify behaviour for any target format peculiarities at all and leave it to the implementations.
+
+Goal is to save users work, not to make sure the output files are valid EPUBs etc.
+
+Call the option 'hint' or 'pragma'.
+
+Can’t we manipulate that already with the manifest?
+
+Almost – we need to stipulate that the files must be stored in manifest document order.
+
+--------
+
+ABe: General suggestion: Move all serialization options to maps. No-one disagrees.
+
+CF: Support XQuery 3.1 and XSLT 3.0 serialization spec 
+
+NG: Writing an archive isn’t in there
+
+⇒ MK will submit augmented zip/unzip proposals 
+
+––––––––
+
+CF: In order to use external processors (written in Java), how do you specify an XQJ driver location, for example.
+
+GB: Steps that talk to relational DBs. 
+
+ABe: There should be processor configuration options.
+
+NG, GB: Sometimes you need to select connection pools, drivers, etc. dynamically.
+
+-------
+
+Calabash extensions that should be standardized:
+

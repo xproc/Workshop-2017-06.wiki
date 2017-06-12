@@ -23,8 +23,27 @@ Hangout URL:
 
 ## Progress Report
 
+### Spec
+
 ABe reports:
 
 XPath 3.1
 [New repo](https://github.com/xproc/3.0-specification/)
 
+Issues no are grouped by topical labels (for ex., [diagnostics](https://github.com/xproc/3.0-specification/labels/diagnostics)
+
+Organising the work, sorting out irrelevant issues
+
+Not much progress since ~April since Norm was quite busy with other things
+
+### Test Suite
+
+DM reports:
+
+Wrote some tests
+
+Found some issues with it (how to test UUID?)
+
+Will look into making XSpec usable for this.
+
+ABe: Sandro Cirully told me that the Norwegians have some XSpec/XProc stuff. ⇒ Ask Jostein

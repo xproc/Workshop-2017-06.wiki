@@ -137,7 +137,7 @@ GI: Maybe represent arbitrary documents not merely as empty documents, but as `/
 ----------
 
 
-GI: Postpone streaming to the next revision
+GI: Postpone streaming to XProc 4.0
 
 CF: You can have streaming now with `fn:fold-left()` and a function that splits base64binary into chunks (not regarding implementation details for the moment)
 
@@ -147,3 +147,4 @@ DM et al.: How do we know when an XML document arrives on an input port whether 
 
 In order to be safe, call `p:document-properties()` on the document. 
 
+HH, DM: Can you introduce something like `p:has-stub(/) as xs:boolean`? Proposals for better names for this shortcut function are welcome.

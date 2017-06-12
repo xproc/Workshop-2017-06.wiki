@@ -124,6 +124,10 @@ Should there be `p:…` functions to access the data and convert it to hexBinary
 
 GI: Maybe represent arbitrary documents not merely as empty documents, but as `/c:document-properties` documents with the map that `p:document-properties()` would return as attributes (map key = attribute name). This document is read-only (you can’t apply `p:add-attribute` to it), but the properties can be accessed in XPath expressions.
 
+------
+
+Example for reading a JSON file and converting it to a map (with `p:parse-json()` as an XProc function on the stub document; it calls `fn:parse-json()`):
+
 ```
 <p:load href="some.json" document-properties="map{'content-type':'application/json'}"/>
 <p:group>
@@ -147,7 +151,7 @@ DM et al.: How do we know when an XML document arrives on an input port whether 
 
 In order to be safe, call `p:document-properties()` on the document. 
 
-HH, DM: Can you introduce something like `p:has-stub(/) as xs:boolean`? Proposals for better names for this shortcut function are welcome.
+HH, DM: Can you introduce something like `p:is-stub(/) as xs:boolean`? Proposals for better names for this shortcut function are welcome.
 
 ## Step library
 

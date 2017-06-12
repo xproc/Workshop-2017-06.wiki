@@ -86,3 +86,29 @@ ABe: 2nd Tuesday of each month
 GI: File reports in the 3.0-specification wiki and point to it on xproc-dev
 
 
+## Arbitrary Documents Support
+
+ABe reports:
+
+Get rid of XML-centric approach
+
+Document as 1. representation of data and 2. properties (MIME type, base uri)
+
+Adopt XQuery document model (may contain more than one top-level element, text node)
+
+(Have to be regular XML docs for p:store and validation though)
+
+Property lookup: Current proposal: by [`p:document-properties()`](http://spec.xproc.org/master/head/xproc30/#f.document-properties)
+
+Question: What is the argument of this function?
+
+Non-XML documents are represented as an empty document
+
+The question whether to let arbitrary XDM items flowing between steps arose again in an [issue](https://github.com/xproc/3.0-specification/issues/112)
+
+ABe: What is the content type of a non-doc XDM item (xs:base64binary, map, …)?
+
+GI: What is the distinction between input ports and options if any XDM value may arrive on a port?
+Will we treat them differently or just call them differently?
+
+

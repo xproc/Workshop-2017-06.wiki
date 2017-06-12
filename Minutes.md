@@ -47,3 +47,12 @@ Found some issues with it (how to test UUID?)
 Will look into making XSpec usable for this.
 
 ABe: Sandro Cirully told me that the Norwegians have some XSpec/XProc stuff. ⇒ Ask Jostein
+
+### Steps
+
+GB reports:
+
+No new steps have been included (except Martin’s generic report step that isn’t included yet)
+
+Infrastructure: File step proposals as issues in the [steps repo](https://github.com/xproc/steps)
+

@@ -60,3 +60,9 @@ No new steps have been included (except Martin’s generic report step that isn�
 Infrastructure: File step proposals as issues in the [steps repo](https://github.com/xproc/steps)
 
 Transfer any proposals for steps from the 3.0-specification repo to said steps repo.
+
+### Documentation
+
+Christophe and Matthieu working on this. No report today since they’re not present.
+
+ABe: They collected some documentation pieces. We should link to them from xproc.org (and update existing links)

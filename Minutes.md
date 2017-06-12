@@ -65,4 +65,24 @@ Transfer any proposals for steps from the 3.0-specification repo to said steps r
 
 Christophe and Matthieu working on this. No report today since they’re not present.
 
-ABe: They collected some documentation pieces. We should link to them from xproc.org (and update existing links)
+ABe: They collected some documentation pieces. We should link to them from xproc.org (and update existing links / remove inaccurate/outdated/duplicated info)
+
+KM: It would be helpful if you could comment on these resources.
+
+NG: Consider using github pages
+
+DM: Just maintain a list with links on github.
+
+⇒ ABe to send a reminder to Christophe tomorrow
+
+### Procedure
+
+GB: Revive the monthly report 
+
+ABe: 2nd Tuesday of each month
+
+(This document serves as this report for tomorrow; documentation group might send an individual report)
+
+GI: File reports in the 3.0-specification wiki and point to it on xproc-dev
+
+

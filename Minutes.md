@@ -1,6 +1,6 @@
 # Minutes of the 2017-06-12 F2F meeting
 
-Hangout URL: 
+Hangout URL: https://hangouts.google.com/call/uktgwhx5yzbmddm5miplexymluy
 
 ## Participants
 

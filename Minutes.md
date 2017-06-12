@@ -134,8 +134,16 @@ GI: Maybe represent arbitrary documents not merely as empty documents, but as `/
 
 (Background for the [document-properties attribute](https://github.com/xproc/3.0-specification/issues/70))
 
+----------
+
+
 GI: Postpone streaming to the next revision
 
 CF: You can have streaming now with `fn:fold-left()` and a function that splits base64binary into chunks (not regarding implementation details for the moment)
 
+----------
+
+DM et al.: How do we know when an XML document arrives on an input port whether it’s a `c:document-properties` stub or an actual XML document with the same top-level element name?
+
+In order to be safe, call `p:document-properties()` on the document. 
 

@@ -122,7 +122,7 @@ ABe: Should the content of non-XML/non-text docs be accessible through XPath?
 
 Should there be `p:…` functions to access the data and convert it to hexBinary, base64binary, etc.? Henry’s objection was: If the doc is a large video, the variable that holds it might use up all main memory.
 
-GI: Maybe represent arbitrary documents not merely as empty documents, but as `/c:document` documents with the map that `p:document-properties()` would return as attributes (map key = attribute name). This document is read-only (you can’t apply `p:add-attribute` to it), but the properties can be accessed in XPath expressions.
+GI: Maybe represent arbitrary documents not merely as empty documents, but as `/c:document-properties` documents with the map that `p:document-properties()` would return as attributes (map key = attribute name). This document is read-only (you can’t apply `p:add-attribute` to it), but the properties can be accessed in XPath expressions.
 
 
 

@@ -197,7 +197,7 @@ NG: Writing an archive isn’t in there
 
 ⇒ MK will submit augmented zip/unzip proposals 
 
-––––––––
+-------
 
 CF: In order to use external processors (written in Java), how do you specify an XQJ driver location, for example.
 
@@ -209,5 +209,51 @@ NG, GB: Sometimes you need to select connection pools, drivers, etc. dynamically
 
 -------
 
-Calabash extensions that should be standardized:
+(at this point, we decided to deal with creating a new community group first, see below)
+
+[Calabash extension steps](http://xmlcalabash.com/docs/reference/cx-steps.html) that should be standardized as optional steps unless noted otherwise:
+
+
+* structured text format (Markdown, AsciiDoc, Textile, …) as a generic replacement for `cx:asciidoctor`
+* Ask Romain and Norm about `cx:collection-manager`
+* `cx:css-formatter`
+* `cx:eval` will probably become `p:run`
+* `cx:get-cookies`, `cx:set-cookies` should probably be part of HTTP responses/requests (as maps)
+* `cx:java-properties`: Maybe use XSLT’s `fn:system-property`, or extend the standardized [`pos:info`](http://exproc.org/proposed/steps/os.html#info)
+* `cs:mathml-to-svg`: Leave it out because of Jeuclid bugs. Maybe revive it if there’s a more reliable library 
+* `cx:message`. There are superseding proposals already
+* `cx:metadata-extractor`. If it’s only for images, maybe use another local name? Or extend it to supporting other (ultimately, any) file types, using for ex. [TIKA](https://www.tutorialspoint.com/tika/tika_metadata_extraction.htm)? Not augment the `c:document-properties` stub by default with these metadata, only upon explicit request. Maybe add an option to make these metadata explicit when loading the images. 
+* `cx:namespace-delete`
+* `cx:pegdown` – merge with `cx:asciidoctor` to something generic
+* Discussion about `cx:pretty-print`. Consensus not to standardize it
+* Discussion about `cx:rdfa`, `cx:rdf-load`, `cx:rdf-store`, `cx:sparql`. Consensus not to standardize them or to postpone standardization
+* `cx:report-errors`: Maybe not standardize it and use standard XProc means? Ask Norm. Also consider synchronizing it with the [new message step](http://markmail.org/message/4r3afri7lusg64uk).
+* `cx:send-mail`: ABe suggests that SMTP and IMAP should be added to `p:http-request` (but not mandatory). Postpone both the outbound and inbound part, have vendor-specific extension steps for the time being
+* `cx:until-unchanged`: Ask Norm about the original purpose. Maybe generalize it?
+* `cx:uri-info`: Ask Norm about the purpose. Maybe already covered by `p:http-request`?
+* [`cx:wait-for-update`](http://xmlcalabash.com/docs/reference/cx-wait-for-update.html)
+* `cxu:compare`: Merge it with `p:compare`. Supply options as maps, thereby allowing different diff tools with different options to be supported.
+
+-------
+
+CF proposes interfacing with message queue systems through AMQP
+
+HH: It’s complicated 
+
+Maybe as vendor-specific extensions
+
+-------
+
+## Community Group
+
+Consensus:
+
+* Trash the “data pipelining use cases community group”
+* Create a new one: XProc Next, modeled after [XPath Next](https://www.w3.org/community/blog/2017/03/07/proposed-group-xpath-next-community-group/)
+
+AN: Add “write specifications” to the goals of XProc Next
+
+Operate under W3C patent policy (good thing™)
+
+⇒ AN will propose this group and be chair once it’s established, GI will be deputy chair.
 

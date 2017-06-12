@@ -111,4 +111,16 @@ ABe: What is the content type of a non-doc XDM item (xs:base64binary, map, …)?
 GI: What is the distinction between input ports and options if any XDM value may arrive on a port?
 Will we treat them differently or just call them differently?
 
+ABe: We’d have to map XDM items to content types (content type / MIME type / media type used interchangeably here)
+([Norm’s proposal](https://github.com/xproc/Workshop-2017-02/wiki/Minutes-for-day-one:-7-February-2017#user-content-review-of-the-current-working-drafts): content-type=“x.vnd/xdm-item”)
+
+CSV, JSON, Markdown as special text files that need either transparent or explicit transformations (from document with text node to map or XML). Not every representation qualifies as a document.
+
+NG: Are there use cases for treating arbitrary XDM items as documents? 
+
+ABe: Should the content of non-XML/non-text docs be accessible through XPath?
+
+Should there be `p:…` functions to access the data and convert it to hexBinary, base64binary, etc.? Henry’s objection was: If the doc is a large video, the variable that holds it might use up all main memory.
+
+
 

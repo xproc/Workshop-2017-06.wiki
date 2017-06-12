@@ -257,3 +257,12 @@ Operate under W3C patent policy (good thing™)
 
 ⇒ AN will propose this group and be chair once it’s established, GI will be deputy chair.
 
+-------
+
+## Any other business
+
+### Schedule
+
+Meeting before or after XML Prague 2018, during which at least the language spec should be finalized
+
+But we need another F2F before (with Norm). Maybe around the XML Summer School in September, or in Frankfurt, which is more convenient for the French colleagues. 

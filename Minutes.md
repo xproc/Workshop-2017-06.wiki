@@ -124,5 +124,6 @@ Should there be `p:…` functions to access the data and convert it to hexBinary
 
 GI: Maybe represent arbitrary documents not merely as empty documents, but as `/c:document-properties` documents with the map that `p:document-properties()` would return as attributes (map key = attribute name). This document is read-only (you can’t apply `p:add-attribute` to it), but the properties can be accessed in XPath expressions.
 
-
+`<p:load href="some.json"/>`
+`<p:variable name="json-as-map" select="p:as-json(/)" as="item()*"/>`
 

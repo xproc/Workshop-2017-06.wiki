@@ -136,7 +136,8 @@ Example for reading a JSON file and converting it to a map (with `p:parse-json()
 </p:group>
 ```
 
-(Background for the [document-properties attribute](https://github.com/xproc/3.0-specification/issues/70))
+(Background for the [document-properties attribute](https://github.com/xproc/3.0-specification/issues/70),
+which is included here only for demonstration purposes. The processor will most likely determine the content type of a local file by extension or by content sniffing, see TIKA below.)
 
 ----------
 

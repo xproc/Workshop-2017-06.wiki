@@ -220,7 +220,7 @@ NG, GB: Sometimes you need to select connection pools, drivers, etc. dynamically
 
 
 * structured text format (Markdown, AsciiDoc, Textile, …) as a generic replacement for `cx:asciidoctor`
-* Ask Romain and Norm about `cx:collection-manager`
+* `cx:collection-manager`: Update after the 2017-06-15 conf call: We could standardize it, but we could also let the processor determine collections based on common document properties.
 * `cx:css-formatter`
 * `cx:eval` will probably become `p:run`
 * `cx:get-cookies`, `cx:set-cookies` should probably be part of HTTP responses/requests (as maps)
@@ -271,3 +271,5 @@ Operate under W3C patent policy (good thing™)
 Meeting before or after XML Prague 2018, during which at least the language spec should be finalized
 
 But we need another F2F before (with Norm). Maybe around the XML Summer School in September, or in Frankfurt, which is more convenient for the French colleagues. 
+
+Update after the 2017-06-15 conf call: Maybe Sept. 9/10 or the following week? Norm will be in the UK, but can also travel to Frankfurt (or Cologne will also be convenient for people from France, Benelux, or UK)

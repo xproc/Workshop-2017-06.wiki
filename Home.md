@@ -39,4 +39,3 @@ http://www.ucl.ac.uk/maps/cruciform-building
 * David Maus
 * Kourosh Mojar
 * Ari Nordström
-* Lech Rzedzicki‏
